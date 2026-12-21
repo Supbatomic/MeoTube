@@ -2,7 +2,7 @@
 
 # MeoTube
 
-**Ứng dụng Android xem video và nghe nhạc từ YouTube**
+**Ứng dụng Android xem video và nghe nhạc từ YouTube, hoàn toàn không có quảng cáo, tắt màn hình vẫn nghe được**
 
 ![Phiên bản](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.3.6-e53935)
 ![Nền tảng](https://img.shields.io/badge/Android-6.0%2B-3ddc84)
@@ -15,6 +15,8 @@
 
 ## Tính năng
 
+- **Hoàn toàn không có quảng cáo:** xem video và nghe nhạc liền mạch.
+- **Tắt màn hình vẫn phát:** khóa máy hay chuyển sang ứng dụng khác, âm thanh vẫn chạy tiếp.
 - **Trang chủ theo chủ đề:** Chính, Âm nhạc, Danh sách phát, Trò chơi, Podcast.
 - **Trình phát video:** chọn chất lượng và tốc độ, phát nền, cửa sổ pop-up, tải xuống.
 - **Trình phát nhạc:** giao diện đĩa than, có danh sách bài tiếp theo, chuyển nhanh về chế độ video.
